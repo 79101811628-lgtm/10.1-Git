@@ -16,3 +16,8 @@ packages = [{include = "10"}]
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+lint = [
+    "mypy (>=1.19.1,<2.0.0)"
+]
