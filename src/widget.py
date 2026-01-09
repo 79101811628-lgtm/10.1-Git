@@ -1,5 +1,6 @@
 from src.masks import get_mask_account, get_mask_card_number
 
+
 def mask_account_card(account_info: str) -> str:
     """Функция которая принимает и карту и номер счёта, выдавая маску"""
 
@@ -28,12 +29,7 @@ test7 = "Visa Gold 5999414228426353"
 test8 = "Счет 73654108430135874305"
 
 
-
 def get_date(date_str: str) -> str:
     date = date_str.split("T")[0]
     year, month, day = date.split("-")
     return f"{day}.{month}.{year}"
-
-
-
-
