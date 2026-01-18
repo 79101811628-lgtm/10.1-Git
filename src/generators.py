@@ -4,7 +4,7 @@ from typing import Iterator
 def filter_by_currency(data_array_transactions: list[dict], filter_currency: str) -> Iterator:
     """
     Принимает массив данных в виде списка транзакций и возвращает итератор ленивых
-    запросов, который поочередно выдает отфильтрованные по виду валюты транзакции.
+    запросов, который поочередно выдает отфильтрованные по виду валюты транзакции..
     """
     for transaction_report in data_array_transactions:
 
