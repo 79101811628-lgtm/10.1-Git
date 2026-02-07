@@ -1,23 +1,16 @@
-[project]
+[tool.poetry]
 name = "10-1git"
 version = "0.1.0"
 description = ""
-authors = [
-    {name = "Твоё Имя",email = "your-email@example.com"}
-]
+authors = ["Твоё Имя <your-email@example.com>"]
 readme = "README.md"
-requires-python = ">=3.13"
-dependencies = [
-]
-
-[tool.poetry]
 packages = [{include = "10"}]
 
-[build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
-build-backend = "poetry.core.masonry.api"
+[tool.poetry.dependencies]
+python = "^3.13"
+requests = "^2.32.5"
 
-[dependency-groups]
-lint = [
-    "mypy (>=1.19.1,<2.0.0)"
-]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
